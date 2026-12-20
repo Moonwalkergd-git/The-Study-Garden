@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141815">
+<title>The Study Garden</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M21 3C11 3 4 8 4 16c0 1.4.3 2.6.7 3.6C6 14 9.5 10.5 14 8.5 10 11.5 7.5 15.5 6.5 20.7c.8.2 1.6.3 2.5.3 7 0 12-5.5 12-18z" fill="currentColor"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M2.5 4.2C6 3.4 9.3 3.8 12 5.7v14.6c-2.7-1.9-6-2.3-9.5-1.5zM21.5 4.2c-3.5-.8-6.8-.4-9.5 1.5v14.6c2.7-1.9 6-2.3 9.5-1.5z" fill="currentColor"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z M14 3v4h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="hist" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4M12 8v4l3 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="chk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="currentColor"/><path d="M8 12.2l2.8 2.8L16 9.6" fill="none" stroke="#141815" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+<a class="skip" href="#view">Skip to content</a>
+<div class="top"><button class="ib menu-btn" data-act="drawer" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">☰</button><nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav></div>
+<aside class="drawer" id="drawer"><nav class="menu" id="drawerMenu" aria-label="Site menu"></nav></aside>
+<main>
+  <div id="notice" role="status"></div>
+  <div id="view" tabindex="-1"></div>
+</main>
+<dialog id="dlg" class="peek" aria-label="Page"><div class="ptool"><button type="button" class="ib" data-act="closeDlg" aria-label="Close page">»</button><span class="grow"></span><button type="button" class="btn ghost danger" data-act="delPeek">Delete</button></div><img class="dcover" src="assets/banner.svg" alt=""><div class="dpad" id="dpad"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
