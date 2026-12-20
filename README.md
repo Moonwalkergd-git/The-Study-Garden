@@ -2,10 +2,6 @@
 
 A standalone, offline-capable study dashboard: tasks, reminders, calendar and weekly planner, Pomodoro Study Hub, subjects with a gradebook, exams, goals, document links and a brain dump. No build step, no dependencies, no server, no API keys.
 
-## Publish on GitHub Pages
-1. Create a repository and upload **the contents of this folder** (so `index.html` sits at the repository root).
-2. Repository **Settings → Pages → Build and deployment → Source: Deploy from a branch**, choose `main` and `/ (root)`, then **Save**.
-3. After a minute the site is live at `https://<your-username>.github.io/<repo-name>/`. Open it in Chrome and use **Install** in the address bar to add it as an app.
 
 You can also open `index.html` directly from disk. Everything works except installing and offline caching, which need http(s).
 
